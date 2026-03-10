@@ -1,0 +1,22 @@
+# venv
+venv/
+env/
+.env
+
+# python cache
+**/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache
+
+# Настройки IDE
+.vscode/
+.idea/
+
+# logs and db
+*.log
+*.sqlite3
+
+# OS files
+.DS_Store
+Thumbs.db
